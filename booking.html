@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Booking</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="booking.css" />
+
+  <!-- FullCalendar CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/index.global.min.css" rel="stylesheet" />
+</head>
+
+<body>
+
+  <header>
+    <div class="header-left">
+      <a href="index.html">Home</a>
+    </div>
+    <h1>Booking</h1>
+    <div class="header-right">
+      <a href="login.php">Admin</a>
+    </div>
+  </header>
+
+  <div class="container">
+
+    <h3>Facility Booking Calendar</h3>
+    <div id="calendar"></div>
+
+    <h2>Booking Form</h2>
+    
+
+    <form action="booking.php" method="POST">
+
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" name="name" required />
+
+      <label for="phone">Phone Number:</label>
+      <input type="tel" id="phone" name="phone" pattern="[0-9]{10,}" placeholder="e.g. 0123456789" required />
+
+      <label for="email">Email Address:</label>
+      <input type="email" id="email" name="email" placeholder="example@email.com" required />
+
+      <label for="date">Select Date:</label>
+      <input type="date" id="date" name="date" required />
+
+      <label>Booking Time:</label>
+      <div class="time-range">
+        <input type="time" id="timeFrom" name="timeFrom" required /> to
+        <input type="time" id="timeTo" name="timeTo" required />
+      </div>
+
+      <label for="place">Location:</label>
+        <select id="place" name="place">
+            <option value="">-- Please choose an option --</option>
+            <option value="meeting_room_A">Meeting Room A</A></option>
+            <option value="computer_lab_1">Computer Lab 1</option>
+            <option value="auditorium">Auditorium</option>
+            <option value="discussion_room_b">Discussion Room B</option>
+            <option value="seminar_room_c">Seminar Room C</option>
+            <option value="activity_hall">Activity Hall</option>
+        </select>
+
+      <label for="comments">Purpose / Comments (Optional):</label>
+      <textarea id="comments" name="comments" rows="4" placeholder="State your purpose or comments here (optional)"></textarea>
+
+      <h3>Booking Rules</h3>
+      <div class="rules-container">
+        <div class="rule-section">
+          <h4>⏰ Booking Time</h4>
+          <p>Bookings are available from 8:00 AM to 10:00 PM daily.</p>
+          <small>Please indicate your arrival time when booking.</small>
+        </div>
+
+        <div class="rule-section">
+          <h4>💰 Cancellation & Payment Policy</h4>
+          <p>Cancellations must be made at least 24 hours before the booking time. Payment is required upon confirmation.</p>
+        </div>
+
+        <div class="rule-section">
+          <h4>💵 Refundable Deposit</h4>
+          <p>A refundable deposit of MYR 200 is required upon booking confirmation. This will be returned if no damages are found after use.</p>
+        </div>
+
+        <div class="rule-section">
+          <h4>👥 Usage Policy</h4>
+          <p>Please ensure the facility is used responsibly and left clean for the next user. Maximum usage per session is 3 hours.</p>
+        </div>
+
+        <div class="rule-section">
+          <h4>🚫 Restrictions</h4>
+          <p>No food or drinks are allowed inside the room. Strictly no smoking.</p>
+        </div>
+      </div>
+
+      <button type="submit" class="bookButton">Confirm Booking</button>
+    </form>
+
+  </div>
+
+  <!-- FullCalendar JS -->
+  <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/index.global.min.js"></script>
+  <!-- JS -->
+  <script src="booking.js"></script>
+
+  
+</body>
+</html>
+

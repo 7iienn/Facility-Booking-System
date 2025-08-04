@@ -1,0 +1,225 @@
+/* General styles */
+
+body {
+  font-family: 'Lato', sans-serif;
+  margin: 0;
+  background-color: #f0f4f7;
+}
+
+header {
+  background-color: #333;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  position: relative;
+}
+
+.header-left,
+.header-right {
+  min-width: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header-left a,
+.header-right a {
+  color: white;
+  text-decoration: none;
+  font-size: 1em;
+  font-weight: bold;
+}
+
+.header-left a:hover,
+.header-right a:hover {
+  color: #ffcc00;
+  transition: color 0.3s ease;
+}
+
+header h1 {
+  margin: 0;
+  flex: 1;
+  text-align: center;
+  font-size: 1.2em;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 20px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* Booking form styles */
+
+/* Consistent form styles */
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: 600;
+    color: #333;
+}
+
+input[type="text"],
+input[type="tel"],
+input[type="email"],
+input[type="date"],
+input[type="time"],
+select,
+textarea {
+    width: 100%;
+    padding: 12px 15px;
+    margin: 8px 0 20px 0;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    background-color: white;
+    font-size: 16px;
+    color: #333;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+
+/* Specific select dropdown styles */
+select {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 15px center;
+    background-size: 16px;
+    padding-right: 40px;
+}
+
+select:focus {
+    outline: none;
+    border-color: #4a90e2;
+    box-shadow: 0 0 0 2px rgba(74, 144, 226, 0.2);
+}
+
+/* Hover states */
+input[type="text"]:hover,
+input[type="tel"]:hover,
+input[type="email"]:hover,
+input[type="date"]:hover,
+input[type="time"]:hover,
+select:hover,
+textarea:hover {
+    border-color: #aaa;
+}
+
+/* Focus states */
+input[type="text"]:focus,
+input[type="tel"]:focus,
+input[type="email"]:focus,
+input[type="date"]:focus,
+input[type="time"]:focus,
+select:focus,
+textarea:focus {
+    border-color: #4a90e2;
+    box-shadow: 0 0 0 2px rgba(74, 144, 226, 0.2);
+}
+
+/* Placeholder styling */
+::placeholder {
+    color: #999;
+    opacity: 1;
+}
+
+/* Time range specific styling */
+.time-range {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 8px 0 20px 0;
+}
+
+.time-range input[type="time"] {
+    flex: 1;
+    margin: 0;
+}
+/* Booking button */
+
+.bookButton {
+  background-color: #333;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 5px;
+  margin-top: 15px;
+  transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.2s ease;
+  display: inline-block;
+}
+
+.bookButton:hover {
+  background-color: #333;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.bookButton:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+/* Rules section */
+
+.rules-container {
+  border-top: 1px solid #ddd;
+  margin-top: 10px;
+}
+
+.rule-section {
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.rule-section h4 {
+  margin: 0;
+  font-weight: 600;
+}
+
+.rule-section p {
+  margin: 5px 0 0 0;
+}
+
+.rule-section small {
+  color: #555;
+}
+
+/* Calendar */
+
+#calendar {
+  margin-bottom: 20px;
+}
+
+/* Responsive adjustments */
+
+@media (max-width: 1024px) {
+  .facility-card {
+    width: 45%; /* two in a row for smaller screens */
+  }
+}
+
+@media (max-width: 768px) {
+  .facility-card {
+    width: 100%; /* full width on mobile */
+  }
+
+  nav {
+    flex-direction: column;
+  }
+
+  nav a {
+    text-align: center;
+    padding: 10px;
+  }
+}
+
+
+
+
